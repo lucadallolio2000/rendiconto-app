@@ -1,6 +1,6 @@
 {
-  "codice": 5,
-  "nome": "1.4",
-  "novita": "Importi delle mail letti meglio e campo importo sbloccato",
-  "sha256": "0814bc677969ed47619db988789c02994345749e7bf4af33fb1b62c6bc10ca83"
+  "codice": 6,
+  "nome": "1.5",
+  "novita": "Da dove paghi, avvisi della banca e meno doppioni",
+  "sha256": "939876d282247df47382255cc6e631fcd0f8be18dfb2281f17edcdd0337a7aab"
 }
